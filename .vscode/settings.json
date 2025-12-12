@@ -1,0 +1,10 @@
+{
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.quickSuggestions": false,
+    "editor.hover.enabled": false,
+    "editor.parameterHints.enabled": false,
+    "editor.wordBasedSuggestions": false,
+    "editor.inlineSuggest.enabled": false,
+    "terminal.integrated.suggest.suggestOnTriggerCharacters": false
+
+}
