@@ -144,7 +144,8 @@ async def delete_campaign(id: int, session: SessionDep):
     session.commit()
 
 
-
+# testing these changes here 
+# no changes requirred 
 
 
 # @app.get("/campaigns")
